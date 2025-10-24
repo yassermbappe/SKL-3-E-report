@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Report - Pengaduan Peretasan atau Pencurian Data Pribadi</title>
+    <!-- Font Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
+        integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-3 d-flex align-items-center" href="index.html">
+                    <i class="bi bi-shield-lock me-2 text-navi"></i>
+                    E-<span class="text-navi">Report</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link px-3" href="#hero">Beranda</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="#about">Tentang</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="#key">Fitur</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="#flow">Alur</a></li>
+                        <li class="nav-item">
+                            <a class="nav-link px-3 btn btn-sm bg-navi text-white ms-2" href="#report">Lapor Sekarang</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="position-relative">
+            <div class="bg-hero"></div>
+            <div class="container text-center text-hero py-5">
+                <h1 class="display-3 fw-bold mb-3">Layanan Pengaduan Peretasan atau Pencurian Data Pribadi</h1>
+                <p class="lead mb-4">
+                    Salurkan aspirasi dan laporan Anda secara mudah, cepat, dan aman.<br>
+                    Setiap pengaduan akan ditangani secara transparan oleh instansi berwenang.
+                </p>
+                <a href="#report" class="hero-btn">Mulai Laporkan Sekarang!</a>
+
+                <div class="stats-box p-4 mx-auto" style="max-width: 800px;">
+                    <h3 class="mb-4">Statistik Pengaduan Terkini</h3>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="stat-item">
+                                <div class="stat-number display-5 fw-bold">1.205</div>
+                                <div class="stat-label">Total Laporan Masuk</div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="stat-item">
+                                <div class="stat-number display-5 fw-bold">115</div>
+                                <div class="stat-label">Sedang Diproses</div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="stat-item">
+                                <div class="stat-number display-5 fw-bold">1.090</div>
+                                <div class="stat-label">Telah Diselesaikan</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about">
+            <div class="container py-5">
+                <h2 class="text-center display-5 fw-bold mb-4">Tentang <span class="text-navi">E-Report</span></h2>
+                <p class="text-center fs-5 text-muted">
+                    E-Report adalah platform digital resmi yang memfasilitasi masyarakat untuk menyampaikan pengaduan,
+                    keluhan, atau aspirasi terkait keamanan siber. Setiap laporan diproses secara transparan dan akuntabel.
+                </p>
+            </div>
+        </section>
+
+        <!-- Key Features -->
+        <section id="key">
+            <div class="container py-5">
+                <h2 class="text-center display-5 fw-bold mb-5">Fitur Unggulan</h2>
+                <div class="row g-4">
+                    <div class="col-md-4 text-center">
+                        <div class="key-icon rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center">
+                            <i class="bi bi-shield-check text-navi fs-1"></i>
+                        </div>
+                        <h3 class="fs-4">Aman & Terpercaya</h3>
+                        <p class="text-muted">Data Anda dilindungi dan hanya diakses oleh petugas berwenang.</p>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <div class="key-icon rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center">
+                            <i class="bi bi-clock-history text-navi fs-1"></i>
+                        </div>
+                        <h3 class="fs-4">Pantau Proses</h3>
+                        <p class="text-muted">Lacak status laporan Anda secara real-time hingga selesai.</p>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <div class="key-icon rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center">
+                            <i class="bi bi-bar-chart-line text-navi fs-1"></i>
+                        </div>
+                        <h3 class="fs-4">Statistik Terbuka</h3>
+                        <p class="text-muted">Data pengaduan ditampilkan secara transparan untuk publik.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Flow -->
+        <section id="flow">
+            <div class="container py-5">
+                <h2 class="text-center display-5 fw-bold mb-5">Alur Pelaporan Peretasan</h2>
+                <div class="row g-4">
+                    <div class="col-md-3">
+                        <div class="card flow-card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <div class="badge rounded-circle bg-navi text-white fs-4 mb-3" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;">1</div>
+                                <h4 class="fs-5">Isi Formulir</h4>
+                                <p class="text-muted small">Lengkapi data dan lampirkan bukti jika ada.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card flow-card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <div class="badge rounded-circle bg-navi text-white fs-4 mb-3" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;">2</div>
+                                <h4 class="fs-5">Verifikasi</h4>
+                                <p class="text-muted small">Petugas memverifikasi laporan Anda dalam 1x24 jam.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card flow-card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <div class="badge rounded-circle bg-navi text-white fs-4 mb-3" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;">3</div>
+                                <h4 class="fs-5">Tindak Lanjut</h4>
+                                <p class="text-muted small">Instansi terkait menangani laporan sesuai kewenangan.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="card flow-card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <div class="badge rounded-circle bg-navi text-white fs-4 mb-3" style="width: 50px; height: 50px; display: flex; align-items: center; justify-content: center;">4</div>
+                                <h4 class="fs-5">Selesai</h4>
+                                <p class="text-muted small">Anda menerima notifikasi dan laporan ditutup.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Report Form -->
+        <section id="report">
+            <div class="container py-5">
+                <h1 class="text-center display-5 fw-bold mb-4">Formulir Pengaduan Peretasan atau Pencurian Data Pribadi</h1>
+                <div class="card p-4 shadow-sm" style="max-width: 700px; margin: 0 auto;">
+                    <form id="formPengaduan">
+                        <div class="mb-3">
+                            <label for="nama" class="form-label">Nama Lengkap</label>
+                            <input type="text" class="form-control" id="nama" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="kategori" class="form-label">Kategori Pengaduan</label>
+                            <select class="form-select" id="kategori" required>
+                                <option value="">Pilih Kategori</option>
+                                <option value="keamanan">Keamanan Siber</option>
+                                <option value="media_sosial">Akun Media Sosial Diretas</option>
+                                <option value="banking">Pencurian Data Perbankan</option>
+                                <option value="data_pribadi">Kebocoran Data Pribadi</option>
+                                <option value="lainnya">Lainnya</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="isi" class="form-label">Isi Pengaduan</label>
+                            <textarea class="form-control" id="isi" rows="5" placeholder="Jelaskan masalah secara detail (waktu, platform, bukti, dll)..." required></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label for="gambar" class="form-label">Lampiran Bukti (Opsional)</label>
+                            <input type="file" class="form-control" id="gambar" accept="image/*,application/pdf">
+                        </div>
+                        <button type="submit" class="btn bg-navi text-white w-100 py-2">Kirim Pengaduan</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <div class="container py-5">
+                <h2 class="text-center display-5 fw-bold mb-4">Kontak Kami</h2>
+                <div class="card mx-auto shadow-sm" style="max-width: 600px;">
+                    <div class="card-body">
+                        <p><strong>Email:</strong> yasser.310709@gmail.com</p>
+                        <p><strong>Telepon:</strong> +62 851-4208-5623</p>
+                        <p><strong>Alamat:</strong> Jl. Raya Jonggol-Dayeuh, Sukanegara, Kec. Jonggol, Kab. Bogor, Jawa Barat 16830</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-custom">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">&copy; 2025 <strong>E-<span class="text-navi">Report</span></strong></p>
+                    <p class="small text-muted mb-0">Layanan Pengaduan Keamanan Siber</p>
+                </div>
+                <div class="col-md-4 text-center mb-3 mb-md-0">
+                    <p class="mb-1"><i class="bi bi-envelope-fill me-2"></i>yasser.310709@gmail.com</p>
+                    <p class="mb-0"><i class="bi bi-telephone-fill me-2"></i>+62 851-4208-5623</p>
+                </div>
+                <div class="col-md-4 text-center text-md-end">
+                    <div class="d-flex justify-content-center justify-content-md-end gap-3">
+                        <a href="https://wa.me/6285142085623" target="_blank" class="text-light hover-accent" title="WhatsApp">
+                            <i class="bi bi-whatsapp fs-5"></i>
+                        </a>
+                        <a href="mailto:yasser.310709@gmail.com" class="text-light hover-accent" title="Email">
+                            <i class="bi bi-envelope fs-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-3 opacity-25">
+            <div class="text-center text-muted small">
+                <p class="mb-0">Dibuat dengan ❤️ untuk melindungi data pribadi masyarakat. Semua laporan ditangani secara rahasia dan transparan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById('formPengaduan').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button[type="submit"]');
+            btn.innerHTML = '<span class="spinner-border spinner-border-sm" role="status"></span> Mengirim...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                alert('Terima kasih! Pengaduan Anda telah dikirim.\n\nCatatan: Versi ini hanya demo.');
+                btn.innerHTML = 'Kirim Pengaduan';
+                btn.disabled = false;
+                this.reset();
+            }, 1500);
+        });
+    </script>
+</body>
+</html>
